@@ -1,0 +1,178 @@
+[
+    {
+        "id": 1,
+        "nombre": "Restaurante Bar La Casa Del Chef",
+        "calificacion": "4,9(97)",
+        "tipo": "Restaurante",
+        "direccion": "Parque Principal, 057450",
+        "comentario": "Excelente Lugar muy bien ambientado con excelente comida y súper atención"
+    },
+    {
+        "id": 2,
+        "nombre": "RESTAURANTE LACTAMIG",
+        "calificacion": "4,5(128)",
+        "tipo": "Restaurante",
+        "direccion": "calle 22 N 35 28, Cl. 22 #0090",
+        "comentario": "Sabor de la comida excelente y un lugar muy agradable."
+    },
+    {
+        "id": 3,
+        "nombre": "Restaurante La Casona",
+        "calificacion": "5,0(1)",
+        "tipo": "Restaurante",
+        "direccion": "Cra. 32 #30-29 a 30-1",
+        "comentario": "Consumo en el lugar· Para llevar"
+    },
+    {
+        "id": 4,
+        "nombre": "Unilagos Frontino",
+        "calificacion": "4,4(68)",
+        "tipo": "Restaurante",
+        "direccion": "Unnamed Road",
+        "comentario": "Excelente lugar la atención prestada es familiar, y la comida exquisita."
+    },
+    {
+        "id": 5,
+        "nombre": "Estadero villa de nore frontino",
+        "calificacion": "4,9(9)",
+        "tipo": "Restaurante",
+        "direccion": "Vereda nore",
+        "comentario": "Ame a Pepa 🐷 ambiente agradable y excelente atención"
+    },
+    {
+        "id": 6,
+        "nombre": "restaurante minos el caleño",
+        "calificacion": "4,3(59)",
+        "tipo": "Restaurante",
+        "direccion": "Cra. 32 #32-8",
+        "comentario": "Muy buena atención, la comida es deliciosa."
+    },
+    {
+        "id": 7,
+        "nombre": "El Portal de la Mandarina",
+        "calificacion": "4,5(17)",
+        "tipo": "Restaurante",
+        "direccion": "Cl. 22 #3528",
+        "comentario": "Consumo en el lugar· Para llevar· Entrega a domicilio"
+    },
+    {
+        "id": 8,
+        "nombre": "Murri parrilla bar",
+        "calificacion": "4,6(80)",
+        "tipo": "Parrilla",
+        "direccion": "Cl. 22 #34-86",
+        "comentario": "Creo que a pesar de ser un sitio de asados no ofrecen los cortes ideales."
+    },
+    {
+        "id": 9,
+        "nombre": "Sabor de mi tierra",
+        "calificacion": "4,5(2)",
+        "tipo": "Restaurante",
+        "direccion": "Cra. 30 #31-06",
+        "comentario": "quedamos muy felices tanto por la comida como por la atención."
+    },
+    {
+        "id": 10,
+        "nombre": "La Martina Df frontino",
+        "calificacion": "4,4(11)",
+        "tipo": "Restaurante",
+        "direccion": "Cra36, Cl. 22 / Vía Manguruma",
+        "comentario": "Sin duda, un lugar al que volveré."
+    },
+    {
+        "id": 11,
+        "nombre": "Asados al barril leños y carbón",
+        "calificacion": "4,9(12)",
+        "tipo": "Barbacoa",
+        "direccion": "QVFF+X9",
+        "comentario": "Excelente vista, súper rica la comida"
+    },
+    {
+        "id": 12,
+        "nombre": "Restaurante Casero",
+        "calificacion": "4,3(3)",
+        "tipo": "Restaurante",
+        "direccion": "Cl. 30 #29-53 a 29-1",
+        "comentario": "Consumo en el lugar· Para llevar"
+    },
+    {
+        "id": 13,
+        "nombre": "Finca Los Lagos Frontino",
+        "calificacion": "5,0(1)",
+        "tipo": "Restaurante",
+        "direccion": "Frontino - Abriaqui vereda",
+        "comentario": "Consumo en el lugar"
+    },
+    {
+        "id": 14,
+        "nombre": "Cafeteria y Panadería el Jardín",
+        "calificacion": "4,4(65)",
+        "tipo": "Cafetería",
+        "direccion": "Cra. 30 #29 64",
+        "comentario": "Pedidos desde el automóvil· Entrega sin contacto"
+    },
+    {
+        "id": 15,
+        "nombre": "Fonda 'El leño'",
+        "calificacion": "4,5(2)",
+        "tipo": "Restaurante",
+        "direccion": "Antioquia",
+        "comentario": "Consumo en el lugar· Para llevar"
+    },
+    {
+        "id": 16,
+        "nombre": "Calienticos",
+        "calificacion": "5,0(2)",
+        "tipo": "Cafetería",
+        "direccion": "Cl. 21 #21-37",
+        "comentario": "Consumo en el lugar· Para llevar"
+    },
+    {
+        "id": 17,
+        "nombre": "BURGUER ASADOS",
+        "calificacion": "4,4(25)",
+        "tipo": "Restaurante",
+        "direccion": "Antioquia",
+        "comentario": "Cerrado ⋅ Abre a las 2 p. m. Excelente lugar, muy buen servicio y la comida deliciosa 😋"
+    },
+    {
+        "id": 18,
+        "nombre": "Amaretto Caffè",
+        "calificacion": "4,9(7)",
+        "tipo": "Restaurante",
+        "direccion": "Cl. 28 #7",
+        "comentario": "Un lugar maravilloso, lleno de calidez y un café de altísima calidad."
+    },
+    {
+        "id": 19,
+        "nombre": "Restaurante como en casa",
+        "calificacion": "4,5(2)",
+        "tipo": "Restaurante",
+        "direccion": "Frontino, Antioquia",
+        "comentario": "Consumo en el lugar· Para llevar"
+    },
+    {
+        "id": 20,
+        "nombre": "Distrito 23",
+        "calificacion": "5,0(1)",
+        "tipo": "Ideal para familias",
+        "direccion": "Frontino, Antioquia",
+        "comentario": "Consumo en el lugar"
+    },
+    {
+        "id": 21,
+        "nombre": "sena",
+        "tipo": "ciudadela",
+        "calificacion": "30",
+        "direccion": "cra sena",
+        "comentario": "szs"
+    },
+    {
+        "id": 22,
+        "nombre": "10milazo",
+        "tipo": "restaurante",
+        "calificacion": "10",
+        "direccion": "principal maguruma",
+        "comentario": "comida de buena calidad"
+    }
+]
